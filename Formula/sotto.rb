@@ -5,11 +5,11 @@ class Sotto < Formula
   depends_on macos: :sequoia
 
   if Hardware::CPU.arm?
-    url "https://github.com/getsotto/sotto/releases/download/v0.9.0/sotto-v0.9.0-aarch64-apple-darwin.tar.gz"
-    sha256 "0c62436bd0864c3a710c3bef1e62f9281ec794fe6d4263e3288659fa7b9cdc8c"
+    url "https://github.com/getsotto/sotto/releases/download/v0.16.0/sotto-v0.16.0-aarch64-apple-darwin.tar.gz"
+    sha256 "a9bbf0ac1f8269dfaed19ac11abc2a8b7aeae2bbe50a52f2ee1cd3cd63610e17"
   else
-    url "https://github.com/getsotto/sotto/releases/download/v0.9.0/sotto-v0.9.0-x86_64-apple-darwin.tar.gz"
-    sha256 "a6c650f02ee09c3cc2418e287a56f96e14266813a55a59c1bc8c6e0db2cf3725"
+    url "https://github.com/getsotto/sotto/releases/download/v0.16.0/sotto-v0.16.0-x86_64-apple-darwin.tar.gz"
+    sha256 "5d1682867c7b49c3ac7af65f66c2681c03ce962b573f84e1434a8a5dfeb5b98d"
   end
 
   def install
